@@ -7,6 +7,9 @@ activestate.com
 # Some Photoshop AI tools (Harmonization and Generative Fill)
 adobe.io
 
+# all other domains are ok and may even have eu geoblock
+ads.reddit.com
+
 # advdownload.advantech.com
 advantech.com
 
@@ -21,6 +24,9 @@ amazon.com
 
 # login.amd.com
 amd.com
+
+# app.amplitude.com/signup
+amplitude.com
 
 # forum.ansible.com
 ansible.com
@@ -117,6 +123,9 @@ cohere.com
 # www3.corsair.com
 corsair.com
 
+# fly.customer.io/signup
+customer.io
+
 # app.deepsource.com
 deepsource.com
 
@@ -152,12 +161,18 @@ elgato.com
 # Some giveaways from store.epicgames.com are not available
 epicgames.com
 
+# all other domains are ok
+exchanger.bits.media
+
 # familysearch.org/identity/signup/
 familysearch.org
 
 # sites.fastspring.com
 # store.fastspring.com
 fastspring.com
+
+# global.fncstatic.com/static/orion/styles/img/fox-news/logos/ws-desktop.png
+fncstatic.com
 
 # docs.fortinet.com
 fortinet.com
@@ -167,6 +182,9 @@ fujitsu.com
 
 # 403 when routed through atlas.cogentco.com networks
 game-info.wiki
+
+# shop.gameloft.com
+gameloft.com
 
 # Main domain (pinata.cloud) does not like access from hosters' IP ranges, so add subdomain only
 gateway.pinata.cloud
@@ -268,6 +286,9 @@ make.com
 
 # wiki.malw.link/network/vpns
 malw.link
+
+# shop.marvelsnap.com
+marvelsnap.com
 
 # downloads.malwarebytes.com
 # data-cdn.mbamupdates.com
@@ -546,13 +567,18 @@ zapier.com
 6pm.com
 8chan.moe
 aave.com
+abb.com
+abercrombie.com
 acurapartswarehouse.com
 adafruit.com
 adam-audio.com
+adidas.com
 adtran.com
 affinity.studio
 agar.io
 airbrake.io
+aircanada.com
+akc.org
 akkadia.org
 alberta.ca
 alienwarearena.com
@@ -596,12 +622,17 @@ bosch-home.co.nz
 bosch-home.com
 bosch-home.com.sg
 bosch-professional.com
+bosch.com
 bosch.de
+boschaftermarket.com
+boschautoparts.com
+boschdiagnostics.com
 bradyid.com
 bricklink.com
 brickset.com
 broccolionline.jp
 bsh-group.com
+btod.com
 buf.build
 bumble.com
 buymeacoffee.com
@@ -613,11 +644,14 @@ canva.com
 canva.dev
 capacitorjs.com
 capcut.com
+carrefouruae.com
 cdromance.org
+cdw.com
 census.gov
 certifytheweb.com
 cesium.com
 cgtrader.com
+charge-test.com
 chatgpt.com
 chipestimate.com
 cici.com
@@ -630,12 +664,14 @@ cocalc.com
 codebrowser.dev
 comazo.de
 completeaccess.audio
+contabo.com
 coolserver-coolleo.com
 copernicus.eu
 corecode.io
 coreweave.com
 coursera.com
 cpu-monkey.com
+credly.com
 crowdstrike.com
 crunchbase.com
 crunchyroll.com
@@ -651,6 +687,7 @@ daz3d.com
 deepl.com
 deepsource.io
 deezer.com
+defense.gov
 designify.com
 desipro.de
 devart.com
@@ -664,11 +701,13 @@ digikey.com
 digikey.sg
 digikeyassets.com
 disctech.com
+disneyplus.com
 dnb.com
 docker.io
 dogpile.com
 dolby.com
 drivesaversdatarecovery.com
+ducati.com
 dyson.ae
 dyson.at
 dyson.be
@@ -756,6 +795,7 @@ flexpool.io
 flourish.studio
 fls.guru
 fluke.com
+flukenetworks.com
 formula1.com
 fortiguard.com
 fosshub.com
@@ -768,6 +808,7 @@ freeimages.com
 freemyip.com
 freescale.com
 futurelearn.com
+fxnetworks.com
 g2a.com
 g711.org
 gambody.com
@@ -776,6 +817,7 @@ game8.co
 gamestop.com
 genspark.ai
 geospy.ai
+getoutline.com
 getsafeonline.org
 ghidra-sre.org
 gmplib.org
@@ -790,9 +832,16 @@ guilded.gg
 habr.com
 hashflare.io
 hashkey.com
+hbomax.com
+hc-ping.com
+hchk.io
 healthline.com
+hollisterco.com
 home-connect.com
+home.by.me
 hostinger.com
+hotels.com
+housebrand.com
 httptoolkit.com
 humblebundle.com
 hume.ai
@@ -957,10 +1006,12 @@ intel.vu
 intel.wf
 intel.yt
 intellipaat.com
+intuit.com
 intuitibits.com
 ioactive.com
 iperf3serverlist.net
 jabra.com
+jamf.com
 jetbrains.space
 joesandbox.com
 jsfiddle.net
@@ -977,9 +1028,12 @@ kroger.com
 last.fm
 launchpad.io
 ldoceonline.com
+legalshield.com
 lego.com
 lenso.ai
 letyshops.com
+lib.rs
+lidarr.audio
 lightning.ai
 linguee.com
 linuxiac.com
@@ -998,10 +1052,12 @@ malwarebytes.org
 manus.im
 manybooks.net
 mattermost.com
+max.com
 maximintegrated.com
 mbed.com
 mediaexpert.pl
 mediamarkt.pl
+medicalnewstoday.com
 meest-shop.com
 megazakaz.com
 megogo.net
@@ -1014,7 +1070,9 @@ microchip.com
 mikrocontroller.net
 militarnyi.com
 mint.com
+mintmobile.com
 mistral.ai
+mixcloud.com
 modivo.pl
 moneypuck.com
 monica.im
@@ -1022,8 +1080,10 @@ monotype.com
 monotypefonts.com
 monster.ie
 mouser.com
+mouser.fi
 multisim.com
 myfonts.com
+myheritage.com
 myprepaidcenter.com
 myrotvorets.center
 nab.com.au
@@ -1034,21 +1094,26 @@ netflix.com
 netscaler.com
 neuesbad.de
 newark.com
+nfl.com
 ngrok.com
 nic.ua
+nike.com
 ninjaone.com
+nitropdf.com
 nordvpn.com
 nsa.gov
 nxp.com
 oaistatic.com
 oasis.app
 oclc.org
+ocstore.com
 octanorm.com
 octanorm.expo.shop
 octopart-clicks.com
 octopart.com
 octostatic.com
 oculus.com
+omnetpp.org
 omnissa.com
 omv-extras.org
 onshape.com
@@ -1068,6 +1133,7 @@ pcmag.com
 pcspecialist.co.uk
 pdfexpert.com
 pencil.dev
+penguin.com
 penguinrandomhouse.com
 pepephone.com
 perforce.com
@@ -1080,10 +1146,14 @@ pi.ai
 pimeyes.com
 pixabay.com
 plugin-alliance.com
+plugshare.com
 pluralsight.com
 pny.com
+porsche.com
 powertoolsuk.co.uk
+primevideo.com
 promods.net
+prowlarr.com
 pump.fun
 pxl.to
 qaweb.dev
@@ -1099,11 +1169,13 @@ readybot.io
 recraft.ai
 redis.com
 redis.io
+redislabs.com
 refinitiv.com
 reims-vgpu.com
 reka.ai
 remove.bg
 replicate.com
+research.net
 resp.app
 reverb.com
 ribbonsoft.com
@@ -1127,20 +1199,28 @@ serialcart.com
 serverkast.com
 setapp.com
 shiksha.com
+shinyhardware.co.uk
 shopee.co.id
 shopee.tw
 shouldianswer.net
 showtime.com
 singlekey-id.com
+siteground.com
+sky.com
 skyshowtime.com
 slideshare.net
+smartbear.co
 smartbear.com
+smartdeploy.com
+snapgene.com
 snort.org
 snyk.io
 soapui.org
 socradar.io
 solarwinds.com
+sonara.ai
 sora.com
+spacelift.io
 spiceworks.com
 splunk.com
 splunkcloud.com
@@ -1158,6 +1238,7 @@ strava.com
 studychat.app
 stuff.co.nz
 superpharm.pl
+surveymonkey.com
 swagger.io
 syncfusion.com
 synoforum.com
@@ -1165,8 +1246,10 @@ synopsys.com
 sysdig.com
 systemtek.co.uk
 tableau.com
+talosintelligence.com
 target.com
 te.com
+techbargains.com
 technobezz.com
 tenable.com
 teslasoft.org
@@ -1179,8 +1262,10 @@ thomas-krenn.com
 ti.com
 tidal.com
 timberland.com
+timberland.de
 together.ai
 tommy.com
+transferwise.com
 tria.ge
 trionworlds.com
 trueachievements.com
@@ -1189,11 +1274,14 @@ trybendy.app
 tsheets.com
 tsmc.com
 tvn24.pl
+typing.com
+uizard.io
 ultimaker.com
 undress.cc
 unscreen.com
 unsplash.com
 upv.es
+upwork.com
 vagrantcloud.com
 vans.com
 vans.de
@@ -1205,14 +1293,17 @@ vectorworks.net
 veeam.com
 veritas.com
 volet.com
+volkswagen-classic-parts.com
 vpnunlimited.com
 vyos.io
 wakanim.tv
 walletconnect.com
 watchguard.com
+watermarkremover.io
 wdfiles.com
 we.tl
 weather.com
+webnames.ca
 weebly.com
 wellfound.com
 wetransfer.com
@@ -1233,5 +1324,6 @@ xrite.com
 yeggi.com
 yithemes.com
 yourdictionary.com
+zedge.net
 zomato.com
 zoosk.com
