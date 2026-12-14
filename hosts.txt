@@ -123,6 +123,9 @@ cohere.com
 # www3.corsair.com
 corsair.com
 
+# api2.cursor.sh
+cursor.sh
+
 # fly.customer.io/signup
 customer.io
 
@@ -391,6 +394,9 @@ prh.com
 # support.ptc.com
 ptc.com
 
+# qoder.com/qoder
+qoder.com
+
 # download.qt.io
 # master.qt.io
 qt.io
@@ -424,11 +430,20 @@ schaeffler.com
 # download.screamingfrog.co.uk
 screamingfrog.co.uk
 
+# global.platform.seconddinnertech.com/documents/obj/ies-hotsoon-draft-sg/Snap/seconddinner_privacy_notice_en.html
+seconddinnertech.com
+
 # store.serif.com/get/universal-licence-2/trial/
 serif.com
 
 # radarr.servarr.com
 servarr.com
+
+# dl.sharefile.com/sfmac
+sharefile.com
+
+# auth.sharefile.io/connect/authorize
+sharefile.io
 
 # xcelerator.siemens.com
 siemens.com
@@ -436,6 +451,9 @@ siemens.com
 # 3dwarehouse.sketchup.com
 # extensions.sketchup.com
 sketchup.com
+
+# ap-southeast-2-cf.nvprod.snapgametech.com (different error)
+snapgametech.com
 
 # store.solidstatelogic.com
 solidstatelogic.com
@@ -651,6 +669,7 @@ census.gov
 certifytheweb.com
 cesium.com
 cgtrader.com
+chainreactioncycles.com
 charge-test.com
 chatgpt.com
 chipestimate.com
@@ -780,6 +799,7 @@ espares.it
 etsy.com
 euro.com.pl
 evike.com
+extra-awards.com
 extremetech.com
 fanatical.com
 fansub.com.br
@@ -791,6 +811,7 @@ fiercepc.co.uk
 filehippo.com
 findagrave.com
 fireworks.ai
+fivetran.com
 flexpool.io
 flourish.studio
 fls.guru
@@ -823,7 +844,9 @@ ghidra-sre.org
 gmplib.org
 gmu.edu
 gmv.com
+gofund.me
 gofundme.com
+gonift.com
 grammarly.com
 griesslehner.at
 grok.com
@@ -850,6 +873,7 @@ hyundainews.com
 iaai.com
 ibm.com
 icd10data.com
+iedb.org
 iherb.com
 ikea.com
 indeed.com
@@ -1043,6 +1067,7 @@ logo.com
 londonstockexchange.com
 lowes.com
 lseg.com
+lyst.com
 m3u.in
 macpaw.com
 macvendors.com
@@ -1059,6 +1084,7 @@ mediaexpert.pl
 mediamarkt.pl
 medicalnewstoday.com
 meest-shop.com
+meetup.com
 megazakaz.com
 megogo.net
 meta.ai
@@ -1089,6 +1115,7 @@ myrotvorets.center
 nab.com.au
 naukri.com
 nba.com
+netacad.com
 netapp.com
 netflix.com
 netscaler.com
@@ -1096,6 +1123,7 @@ neuesbad.de
 newark.com
 nfl.com
 ngrok.com
+ni.com
 nic.ua
 nike.com
 ninjaone.com
@@ -1139,6 +1167,7 @@ pepephone.com
 perforce.com
 peter-tanner.com
 pexels.com
+philiascans.org
 philscomputerlab.com
 phishtank.com
 photonengine.com
@@ -1151,6 +1180,7 @@ pluralsight.com
 pny.com
 porsche.com
 powertoolsuk.co.uk
+primark.com
 primevideo.com
 promods.net
 prowlarr.com
@@ -1159,6 +1189,7 @@ pxl.to
 qaweb.dev
 qcad.org
 qobuz.com
+qodana.cloud
 qualcomm.com
 quicknode.com
 qwant.com
@@ -1204,6 +1235,7 @@ shopee.co.id
 shopee.tw
 shouldianswer.net
 showtime.com
+sigsauer.com
 singlekey-id.com
 siteground.com
 sky.com
@@ -1235,6 +1267,7 @@ steganos.com
 stereophile.com
 stockx.com
 strava.com
+streamable.com
 studychat.app
 stuff.co.nz
 superpharm.pl
@@ -1244,6 +1277,7 @@ syncfusion.com
 synoforum.com
 synopsys.com
 sysdig.com
+syslog-ng.com
 systemtek.co.uk
 tableau.com
 talosintelligence.com
@@ -1291,6 +1325,7 @@ vans.nl
 vans.se
 vectorworks.net
 veeam.com
+verificationacademy.com
 veritas.com
 volet.com
 volkswagen-classic-parts.com
@@ -1314,6 +1349,7 @@ wise.com
 wk.cz
 wonderclub.com
 wunderground.com
+x-minus.pro
 xda-developers.com
 xdaforums.com
 xenserver.com
